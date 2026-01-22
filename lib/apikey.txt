@@ -1,0 +1,36 @@
+POST
+
+{{base_url}}/api/v1/auth/authEmail   api key for login up
+parameters
+{
+    "email": "poulastaadas2@gmail.com",
+    "password": "password@1" newPassword
+}
+
+POST 
+http://kyoku.poulastaa.shop:9000/api/v1/auth/authEmail       api ley for signup 
+
+parameters
+{
+    "email": "anshudas73@gmail.com",
+    "password": "password@1",
+    "username" : "Anshu Das"
+}
+
+
+GET
+USER AUTHETICATION MAIL 
+
+API = http://kyoku.poulastaa.shop:9000/api/v1/auth/verifyEmail?token=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJUT0tFTl9WRVJJRklDQVRJT05fTUFJTCIsImF1ZCI6Imp3dC1hdWRpZW5jZSIsImlzcyI6Imh0dHA6Ly8wLjAuMC4wOjkwMDAvIiwiVkVSSUZJQ0FUSU9OX01BSUxfVE9LRU5fS0VZIjoiYW5zaHVkYXM3M0BnbWFpbC5jb20iLCJleHAiOjE3NTAyNjM0Njd9.q0V--lE3dp8nz92DrZncr9OiRDRAK5SnTNz6WH0rYgjmlP66Bnx2R2TC6bL3l8EImP6qRnfklL3atst3TYEYgA
+TOKEN= eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJUT0tFTl9WRVJJRklDQVRJT05fTUFJTCIsImF1ZCI6Imp3dC1hdWRpZW5jZSIsImlzcyI6Imh0dHA6Ly8wLjAuMC4wOjkwMDAvIiwiVkVSSUZJQ0FUSU9OX01BSUxfVE9LRU5fS0VZIjoiYW5zaHVkYXM3M0BnbWFpbC5jb20iLCJleHAiOjE3NTAyNjM0Njd9.q0V--lE3dp8nz92DrZncr9OiRDRAK5SnTNz6WH0rYgjmlP66Bnx2R2TC6bL3l8EImP6qRnfklL3atst3TYEYgA
+
+verify Authentication Mail (Polling)
+https://stock-recommendation-server.postman.co/workspace/5a032b95-bb35-4a29-beb6-f1d6967dd0b9/request/27246738-8649b621-572c-4455-b88c-d011b26285a5?action=share&source=copy-link&creator=46009294&active-environment=e8723e69-dc09-4976-aa4b-11a108e54630
+
+API=
+http://kyoku.poulastaa.shop:9000/api/v1/auth/verifyAuthenticationMail?email=poulastaadas2@gmail.com
+
+
+refresh token
+API key=
+http://kyoku.poulastaa.shop:9000/api/v1/auth/refreshToken
